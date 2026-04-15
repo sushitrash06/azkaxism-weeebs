@@ -1,3 +1,4 @@
+import React from "react";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { Rocket, Sparkles, Code2, Zap } from "lucide-react";
