@@ -4,9 +4,15 @@ import { Rocket, Sparkles, Code2, Zap } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden speed-lines">
+    <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden galaxy-bg text-white">
+      {/* Nebula effects */}
+      <div className="nebula" />
+      
       {/* Halftone background */}
-      <div className="absolute inset-0 halftone pointer-events-none" />
+      <div className="absolute inset-0 halftone pointer-events-none opacity-20" />
+      
+      {/* Speed lines overlay */}
+      <div className="absolute inset-0 speed-lines pointer-events-none opacity-10" />
 
       <div className="container mx-auto px-4 z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
@@ -36,7 +42,7 @@ export default function Hero() {
               <span className="text-secondary underline decoration-[10px] decoration-black dark:decoration-white">SAFIRA</span>
             </h1>
             
-            <div className="speech-bubble mb-8 max-w-xl mx-auto lg:mx-0 transform rotate-1">
+            <div className="speech-bubble mb-8 max-w-xl mx-auto lg:mx-0 transform rotate-1 bg-black/80 border-white text-white after:border-t-black/80">
               <p className="text-lg font-bold">
                 "I'm a frontend developer with over 4 years of experience bringing sleek, user-friendly web and mobile apps to life. Proficient in React, Next.js, and React Native." 
                 <span className="text-primary"> - The Peak Dev.</span>
